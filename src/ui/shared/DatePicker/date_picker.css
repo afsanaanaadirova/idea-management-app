@@ -1,0 +1,94 @@
+.react-datepicker {
+    border: none !important;
+    -webkit-border-radius: 12px !important;
+    -moz-border-radius: 12px !important;
+    border-radius: 12px !important;
+    -webkit-box-shadow: rgba(0, 0, 0, 0.8) 0px 0 10px;
+    -moz-box-shadow: rgba(0, 0, 0, 0.8) 0 0 10px;
+    box-shadow: rgba(0, 0, 0, 0.8) 0 0 10px;
+    overflow: hidden;
+}
+
+.react-datepicker-popper {
+    /* Must stay above header/panel overlays */
+    z-index: 2147483647 !important;
+}
+
+.react-datepicker-popper[data-placement^="bottom"] .react-datepicker__triangle::after {
+    border-bottom-color: white !important;
+}
+
+.react-datepicker__header {
+    background-color: #ffffff !important;
+    border-bottom: none !important;
+}
+
+.react-datepicker__navigation {
+    top: 16px !important;
+}
+
+.react-datepicker__navigation--previous {
+    left: 16px !important;
+}
+
+.react-datepicker__navigation--next {
+    right: 16px !important;
+}
+
+.react-datepicker__current-month {
+    padding-top: 12px;
+    font-weight: 500 !important;
+    color: #364152 !important;
+}
+
+.react-datepicker__month {
+    display: flex;
+    flex-direction: column;
+}
+
+.react-datepicker__week {
+    display: flex;
+}
+
+.react-datepicker__day-names {
+    margin-top: 12px;
+    padding: 0 4px;
+    display: flex;
+}
+
+.react-datepicker__day-names>.react-datepicker__day-name {
+    font-weight: 500 !important;
+    color: #364152 !important;
+}
+
+.react-datepicker__day-name {
+    width: 40px !important;
+}
+
+.react-datepicker__day {
+    width: 40px !important;
+    height: 40px !important;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+}
+
+.react-datepicker__day:hover {
+    border-radius: 100% !important;
+}
+
+.react-datepicker__day--selected {
+    border-radius: 100% !important;
+    background-color: #1570ef !important;
+    color: white !important;
+}
+
+.react-datepicker__day--today,
+.react-datepicker__day--keyboard-selected {
+    border-radius: 100% !important;
+    color: white !important;
+}
+
+.react-datepicker__current-month {
+    padding: 16px 0 !important;
+}

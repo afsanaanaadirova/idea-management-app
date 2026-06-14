@@ -1,0 +1,20 @@
+<svg width="480" height="258" viewBox="0 0 480 258" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_19254_51548" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="-1" width="480" height="259">
+<rect width="480" height="259" transform="translate(0 -1)" fill="url(#paint0_linear_19254_51548)"/>
+</mask>
+<g mask="url(#mask0_19254_51548)">
+<circle cx="240" cy="144" r="83.5" stroke="#2E90FA"/>
+<circle cx="240" cy="144" r="99.5" stroke="#53B1FD"/>
+<circle cx="240" cy="144" r="115.5" stroke="#84CAFF"/>
+<circle cx="240" cy="144" r="131.5" stroke="#B2DDFF"/>
+<circle cx="240" cy="144" r="147.5" stroke="#D1E9FF"/>
+<circle cx="240" cy="144" r="163.5" stroke="#EFF8FF"/>
+<circle opacity="0.5" cx="240" cy="144" r="179.5" stroke="#EFF8FF"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_19254_51548" x1="240" y1="0" x2="240" y2="259" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

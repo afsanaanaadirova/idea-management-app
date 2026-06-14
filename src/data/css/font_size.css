@@ -1,0 +1,308 @@
+@theme {
+  /* 11px */
+  --text-11px400: 11px;
+  --text-11px400--font-weight: 400;
+  --text-11px400--line-height: 14px;
+
+  --text-11px500: 11px;
+  --text-11px500--font-weight: 500;
+  --text-11px500--line-height: 14px;
+
+  /* 12px */
+  --text-12px300: 12px;
+  --text-12px300--font-weight: 300;
+  --text-12px300--line-height: 14px;
+
+  --text-12px400: 12px;
+  --text-12px400--font-weight: 400;
+  --text-12px400--line-height: 14px;
+
+  --text-12px500: 12px;
+  --text-12px500--font-weight: 500;
+  --text-12px500--line-height: 14px;
+
+  --text-12px600: 12px;
+  --text-12px600--font-weight: 600;
+  --text-12px600--line-height: 14px;
+
+  --text-12px700: 12px;
+  --text-12px700--font-weight: 700;
+  --text-12px700--line-height: 14px;
+
+  /* 13px */
+  --text-13px400: 13px;
+  --text-13px400--font-weight: 400;
+  --text-13px400--line-height: 18px;
+
+  --text-13px500: 13px;
+  --text-13px500--font-weight: 500;
+  --text-13px500--line-height: 18px;
+
+  /* 14px */
+  --text-14px300: 14px;
+  --text-14px300--font-weight: 300;
+  --text-14px300--line-height: 16px;
+
+  --text-14px400: 14px;
+  --text-14px400--font-weight: 400;
+  --text-14px400--line-height: 16px;
+
+  --text-14px500: 14px;
+  --text-14px500--font-weight: 500;
+  --text-14px500--line-height: 16px;
+
+  --text-14px600: 14px;
+  --text-14px600--font-weight: 600;
+  --text-14px600--line-height: 16px;
+
+  --text-14px700: 14px;
+  --text-14px700--font-weight: 700;
+  --text-14px700--line-height: 16px;
+
+  /* 15px */
+  --text-15px300: 15px;
+  --text-15px300--font-weight: 300;
+  --text-15px300--line-height: 22px;
+
+  --text-15px400: 15px;
+  --text-15px400--font-weight: 400;
+  --text-15px400--line-height: 22px;
+
+  --text-15px500: 15px;
+  --text-15px500--font-weight: 500;
+  --text-15px500--line-height: 22px;
+
+  /* 16px */
+  --text-16px300: 16px;
+  --text-16px300--font-weight: 300;
+  --text-16px300--line-height: 22px;
+
+  --text-16px400: 16px;
+  --text-16px400--font-weight: 400;
+  --text-16px400--line-height: 24px;
+
+  --text-16px500: 16px;
+  --text-16px500--font-weight: 500;
+  --text-16px500--line-height: 24px;
+
+  --text-16px600: 16px;
+  --text-16px600--font-weight: 600;
+  --text-16px600--line-height: 24px;
+
+  --text-16px700: 16px;
+  --text-16px700--font-weight: 700;
+  --text-16px700--line-height: 24px;
+
+  /* 18px */
+  --text-18px300: 18px;
+  --text-18px300--font-weight: 300;
+  --text-18px300--line-height: 26px;
+
+  --text-18px400: 18px;
+  --text-18px400--font-weight: 400;
+  --text-18px400--line-height: 26px;
+
+  --text-18px500: 18px;
+  --text-18px500--font-weight: 500;
+  --text-18px500--line-height: 26px;
+
+  --text-18px600: 18px;
+  --text-18px600--font-weight: 600;
+  --text-18px600--line-height: 26px;
+
+  --text-18px700: 18px;
+  --text-18px700--font-weight: 700;
+  --text-18px700--line-height: 26px;
+
+
+  /* 20px */
+  --text-20px300: 20px;
+  --text-20px300--font-weight: 300;
+  --text-20px300--line-height: 28px;
+
+  --text-20px400: 20px;
+  --text-20px400--font-weight: 400;
+  --text-20px400--line-height: 28px;
+
+  --text-20px500: 20px;
+  --text-20px500--font-weight: 500;
+  --text-20px500--line-height: 28px;
+
+  --text-20px600: 20px;
+  --text-20px600--font-weight: 600;
+  --text-20px600--line-height: 28px;
+
+  --text-20px700: 20px;
+  --text-20px700--font-weight: 700;
+  --text-20px700--line-height: 28px;
+
+  /* 24px */
+  --text-24px300: 24px;
+  --text-24px300--font-weight: 300;
+  --text-24px300--line-height: 40px;
+
+  --text-24px400: 24px;
+  --text-24px400--font-weight: 400;
+  --text-24px400--line-height: 40px;
+
+  --text-24px500: 24px;
+  --text-24px500--font-weight: 500;
+  --text-24px500--line-height: 40px;
+
+  --text-24px600: 24px;
+  --text-24px600--font-weight: 600;
+  --text-24px600--line-height: 40px;
+
+  --text-24px700: 24px;
+  --text-24px700--font-weight: 700;
+  --text-24px700--line-height: 32px;
+
+  /* 30px */
+  --text-30px300: 30px;
+  --text-30px300--font-weight: 300;
+  --text-30px300--line-height: 40px;
+
+  --text-30px400: 30px;
+  --text-30px400--font-weight: 400;
+  --text-30px400--line-height: 40px;
+
+  --text-30px500: 30px;
+  --text-30px500--font-weight: 500;
+  --text-30px500--line-height: 40px;
+
+  --text-30px600: 30px;
+  --text-30px600--font-weight: 600;
+  --text-30px600--line-height: 40px;
+
+  --text-30px700: 30px;
+  --text-30px700--font-weight: 700;
+  --text-30px700--line-height: 40px;
+
+
+  /* 32px */
+  --text-32px300: 32px;
+  --text-32px300--font-weight: 300;
+  --text-32px300--line-height: 42px;
+
+  --text-32px400: 32px;
+  --text-32px400--font-weight: 400;
+  --text-32px400--line-height: 42px;
+
+  --text-32px500: 32px;
+  --text-32px500--font-weight: 500;
+  --text-32px500--line-height: 42px;
+
+  --text-32px600: 32px;
+  --text-32px600--font-weight: 600;
+  --text-32px600--line-height: 42px;
+
+  --text-32px700: 32px;
+  --text-32px700--font-weight: 700;
+  --text-32px700--line-height: 42px;
+
+  /* 36px */
+  --text-36px300: 36px;
+  --text-36px300--font-weight: 300;
+  --text-36px300--line-height: 46px;
+
+  --text-36px400: 36px;
+  --text-36px400--font-weight: 400;
+  --text-36px400--line-height: 46px;
+
+  --text-36px500: 36px;
+  --text-36px500--font-weight: 500;
+  --text-36px500--line-height: 46px;
+
+  --text-36px600: 36px;
+  --text-36px600--font-weight: 600;
+  --text-36px600--line-height: 46px;
+
+  --text-36px700: 36px;
+  --text-36px700--font-weight: 700;
+  --text-36px700--line-height: 46px;
+
+
+  /* 40px */
+  --text-40px300: 40px;
+  --text-40px300--font-weight: 300;
+  --text-40px300--line-height: 50px;
+
+  --text-40px400: 40px;
+  --text-40px400--font-weight: 400;
+  --text-40px400--line-height: 50px;
+
+  --text-40px500: 40px;
+  --text-40px500--font-weight: 500;
+  --text-40px500--line-height: 50px;
+
+  --text-40px600: 40px;
+  --text-40px600--font-weight: 600;
+  --text-40px600--line-height: 50px;
+
+  --text-40px700: 40px;
+  --text-40px700--font-weight: 700;
+  --text-40px700--line-height: 50px;
+
+  /* 48px */
+  --text-48px300: 48px;
+  --text-48px300--font-weight: 300;
+  --text-48px300--line-height: 60px;
+
+  --text-48px400: 48px;
+  --text-48px400--font-weight: 400;
+  --text-48px400--line-height: 60px;
+
+  --text-48px500: 48px;
+  --text-48px500--font-weight: 500;
+  --text-48px500--line-height: 60px;
+
+  --text-48px600: 48px;
+  --text-48px600--font-weight: 600;
+  --text-48px600--line-height: 60px;
+
+  --text-48px700: 48px;
+  --text-48px700--font-weight: 700;
+  --text-48px700--line-height: 60px;
+
+  /* 64px */
+  --text-64px300: 64px;
+  --text-64px300--font-weight: 300;
+  --text-64px300--line-height: 80px;
+
+  --text-64px400: 64px;
+  --text-64px400--font-weight: 400;
+  --text-64px400--line-height: 80px;
+
+  --text-64px500: 64px;
+  --text-64px500--font-weight: 500;
+  --text-64px500--line-height: 80px;
+
+  --text-64px600: 64px;
+  --text-64px600--font-weight: 600;
+  --text-64px600--line-height: 80px;
+
+  --text-64px700: 64px;
+  --text-64px700--font-weight: 700;
+  --text-64px700--line-height: 80px;
+
+  /* 160px */
+  --text-160px300: 160px;
+  --text-160px300--font-weight: 300;
+  --text-160px300--line-height: 180px;
+
+  --text-160px400: 160px;
+  --text-160px400--font-weight: 400;
+  --text-160px400--line-height: 180px;
+
+  --text-160px500: 160px;
+  --text-160px500--font-weight: 500;
+  --text-160px500--line-height: 180px;
+
+  --text-160px600: 160px;
+  --text-160px600--font-weight: 600;
+  --text-160px600--line-height: 180px;
+
+  --text-160px700: 160px;
+  --text-160px700--font-weight: 700;
+  --text-160px700--line-height: 180px;
+}

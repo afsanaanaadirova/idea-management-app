@@ -1,0 +1,20 @@
+.ql-picker-label {
+    font-weight: bold;
+    font-size: 16px;
+    color: #333;
+    border: 1px solid;
+}
+
+.ql-toolbar {
+    border: none !important;
+}
+
+.ql-container.ql-snow {
+    border: none;
+}
+
+.ql-editor {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    min-height: 200px;
+}

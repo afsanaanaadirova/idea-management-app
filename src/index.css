@@ -1,0 +1,166 @@
+@import "tailwindcss";
+@import "./data/css/font_family.css";
+@import "./data/css/colors.css";
+@import "./data/css/font_size.css";
+
+:root {
+  --sidebar-width: 292px;
+}
+
+@layer utilities {
+  .container {
+    @apply mx-auto px-8;
+  }
+
+  .container-mobile {
+    @apply mx-auto max-w-360;
+  }
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+  }
+
+  body {
+    font-family: "Inter";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: white;
+  }
+
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px white inset !important;
+  }
+
+  input[type="checkbox"] {
+    -webkit-appearance: none;
+    appearance: none;
+    margin: 0;
+    font: inherit;
+    color: currentColor;
+    width: 1rem;
+    height: 1rem;
+    border: 1px solid #cdd5df;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: white;
+    position: relative;
+    transition:
+      border-color 120ms ease-in-out,
+      background-color 120ms ease-in-out;
+  }
+
+  input[type="checkbox"]::before {
+    content: "";
+    position: absolute;
+    /* parent-ə bağladıq */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    /* mərkəzləşdir + scale anim */
+    width: 70%;
+    /* artıq % işləyəcək */
+    height: 70%;
+    transition: 120ms transform ease-in-out;
+    background-color: white;
+    clip-path: polygon(14% 44%, 0% 60%, 40% 100%, 100% 20%, 80% 0%, 38% 62%);
+  }
+
+  input[type="checkbox"]:checked {
+    background-color: #1570ef;
+    border: none;
+  }
+
+  input[type="checkbox"]:checked::before {
+    transform: translate(-50%, -50%) scale(1);
+    /* scale 1 olunca görünəcək */
+  }
+
+  input::-webkit-outer-spin-button,
+  input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+.Toastify__toast {
+  width: 286px;
+  height: 56px;
+  color: black !important;
+  display: flex;
+  gap: 12px;
+  padding-left: 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "Inter";
+}
+
+.Toastify__toast--success {
+  border-left: 5px solid var(--color-success-500);
+  background-color: var(--color-success-50) !important;
+}
+
+.Toastify__toast--info {
+  border-left: 5px solid var(--color-primary-500);
+  background-color: var(--color-primary-50) !important;
+}
+
+.Toastify__toast--error {
+  border-left: 5px solid var(--color-error-500);
+  background-color: var(--color-error-50) !important;
+}
+
+.Toastify__toast--warning {
+  border-left: 5px solid var(--color-warning-500);
+  background-color: var(--color-warning-50) !important;
+}
+
+.star {
+  font-size: 26px;
+  color: #ccc;
+  transition: color 0.2s ease;
+}
+
+.star.filled {
+  color: #007bff;
+}
+.swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-model-scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+.custom-model-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #e5e7eb;
+  border-radius: 20px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #e5e7eb;
+  border-radius: 20px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #d1d5db;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}

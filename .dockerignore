@@ -1,0 +1,5 @@
+.git
+.gitignore
+.gitlab-ci.yml
+Dockerfileexit
+node_modules
