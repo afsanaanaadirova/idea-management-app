@@ -1,4 +1,4 @@
-# Idea Portal — SafeIz
+# Idea Portal 
 
 A web application for collecting, evaluating, and managing ideas within the company. Built with React + TypeScript + Vite, deployed via GitLab CI/CD.
 
